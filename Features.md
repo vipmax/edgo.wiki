@@ -1,18 +1,17 @@
 # Features
 
+## Lsp Support
+[video](https://github.com/vipmax/edgo/assets/4265482/18130ed9-76f7-45c6-9324-5bb5b0b314cd)
+
 ## Files Tree
 [video](https://github.com/vipmax/edgo/assets/4265482/37ffa91c-7dc4-4926-91e7-40fc1b768082)
 
-## Autocompletion and Lsp
-
-[video](https://github.com/vipmax/edgo/assets/4265482/18130ed9-76f7-45c6-9324-5bb5b0b314cd)
-
-
 ## Smart Selection
-
 [video](https://github.com/vipmax/edgo/assets/4265482/76197b40-5622-4623-9be3-034bf4a4a3b1)
 
-## Tests Execution
+## Code Execution
+[video](https://github.com/vipmax/edgo/assets/4265482/b2e6ab1c-bd88-482b-91d6-2ea88ad83c54)
 
+## Tests Execution
 [video](https://github.com/vipmax/edgo/assets/4265482/398b925c-0e5e-4c4f-97b6-3a16b4e0d55f)
 
