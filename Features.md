@@ -1,5 +1,8 @@
 # Features
 
+## Highlighting 
+[video](https://github.com/vipmax/edgo/assets/4265482/0498c112-2c3a-4c18-8671-b44a4f2045e7)
+
 ## Lsp Support
 [video](https://github.com/vipmax/edgo/assets/4265482/18130ed9-76f7-45c6-9324-5bb5b0b314cd)
 
