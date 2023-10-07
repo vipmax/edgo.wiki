@@ -6,6 +6,9 @@
 ## Files Tree
 [video](https://github.com/vipmax/edgo/assets/4265482/37ffa91c-7dc4-4926-91e7-40fc1b768082)
 
+## Files Search
+[video](https://github.com/vipmax/edgo/assets/4265482/26b29461-ce3e-45c7-a3e2-1af0dcd1932a)
+
 ## Smart Selection
 [video](https://github.com/vipmax/edgo/assets/4265482/76197b40-5622-4623-9be3-034bf4a4a3b1)
 
