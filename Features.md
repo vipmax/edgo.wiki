@@ -1,8 +1,5 @@
 # Features
 
-## Highlighting 
-[video](https://github.com/vipmax/edgo/assets/4265482/0498c112-2c3a-4c18-8671-b44a4f2045e7)
-
 ## Lsp
 [video](https://github.com/vipmax/edgo/assets/4265482/18130ed9-76f7-45c6-9324-5bb5b0b314cd)
 
@@ -23,3 +20,7 @@
 
 ## Smart Selection
 [video](https://github.com/vipmax/edgo/assets/4265482/76197b40-5622-4623-9be3-034bf4a4a3b1)
+
+## Highlighting 
+[video](https://github.com/vipmax/edgo/assets/4265482/0498c112-2c3a-4c18-8671-b44a4f2045e7)
+
